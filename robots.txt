@@ -1,4 +1,38 @@
+
+# General Search Engine Crawlers
 User-agent: *
 Allow: /
 
+# OpenAI - ChatGPT Search and AI Crawling
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Google AI Crawler Policy
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic - Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Sitemap
 Sitemap: https://sayedikhtiazahmed.netlify.app/sitemap.xml
